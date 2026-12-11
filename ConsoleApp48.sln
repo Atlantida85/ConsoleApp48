@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp48", "ConsoleApp48\ConsoleApp48.csproj", "{BE0BA30E-5B67-40C1-AC59-C946C9C2E9AF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BE0BA30E-5B67-40C1-AC59-C946C9C2E9AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE0BA30E-5B67-40C1-AC59-C946C9C2E9AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE0BA30E-5B67-40C1-AC59-C946C9C2E9AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE0BA30E-5B67-40C1-AC59-C946C9C2E9AF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
